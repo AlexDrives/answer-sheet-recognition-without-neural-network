@@ -1,0 +1,10 @@
+# requirements.txt
+# Core numerical & image processing
+numpy>=1.21
+opencv-python>=4.6
+
+# GUI
+PyQt5>=5.15
+
+# Config files
+PyYAML>=6.0

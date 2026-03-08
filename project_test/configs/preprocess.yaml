@@ -1,0 +1,21 @@
+# ====================================
+# Answer Sheet Preprocess Configuration
+# ====================================
+
+resize:
+  target_width: 1200
+
+blur:
+  kernel_size: 5
+
+clahe:
+  clip_limit: 2.0
+  tile_grid_size: 8
+
+threshold:
+  block_size: 25
+  C: 10
+
+canny:
+  low_threshold: 50
+  high_threshold: 150

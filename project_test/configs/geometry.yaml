@@ -1,0 +1,5 @@
+
+  # 输出图像尺寸（warpPerspective 用）
+  output_size:
+    width: 2480
+    height: 3508
